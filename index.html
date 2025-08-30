@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Career Quest</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #E0E0E0;
+            line-height: 1.6;
+        }
+
+        .font-game {
+            font-family: 'Press Start 2P', cursive;
+        }
+
+        .scroll-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        .scroll-container::-webkit-scrollbar-thumb {
+            background-color: #4a5568;
+            border-radius: 4px;
+        }
+        .scroll-container::-webkit-scrollbar-track {
+            background-color: #2d3748;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4 md:p-8">
+    <header class="w-full text-center py-8">
+        <h1 class="font-game text-4xl sm:text-5xl text-blue-400 drop-shadow-lg">The Career Quest</h1>
+    </header>
+
+    <main class="w-full max-w-4xl p-4 md:p-8 bg-gray-800 rounded-2xl shadow-xl transition-all duration-500">
+        <!-- Landing Page -->
+        <section id="landing-page" class="flex flex-col items-center text-center space-y-8">
+            <h2 class="font-game text-3xl sm:text-4xl text-white">Welcome, Adventurer!</h2>
+            <p class="text-lg text-gray-300 max-w-2xl">Embark on a quest to find a career that fits your unique personality and talents. Your journey to your next great achievement starts here.</p>
+            <button id="start-quest-btn" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105">
+                Start Your Quest
+            </button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-page" class="hidden flex flex-col items-center">
+            <h2 class="font-game text-3xl sm:text-4xl mb-6 text-yellow-400">The Gauntlet of Personality</h2>
+            <div id="quiz-container" class="w-full space-y-8">
+                <!-- Questions will be dynamically injected here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Profile Page -->
+        <section id="profile-page" class="hidden flex flex-col items-center text-center space-y-6">
+            <div class="bg-gray-700 p-6 rounded-2xl w-full shadow-inner">
+                <div class="flex flex-col sm:flex-row items-center justify-center sm:justify-start space-y-4 sm:space-y-0 sm:space-x-8">
+                    <div class="relative w-24 h-24 sm:w-32 sm:h-32 rounded-full border-4 border-yellow-400 bg-gray-600 flex items-center justify-center">
+                        <span id="profile-icon" class="text-5xl sm:text-7xl">⚔️</span>
+                    </div>
+                    <div class="text-left">
+                        <h3 class="font-game text-2xl sm:text-3xl text-white">Your Profile</h3>
+                        <p class="text-xl text-gray-300">Class: <span id="player-class" class="font-bold text-blue-400">Loading...</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills & Achievements -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+                <div class="bg-gray-700 p-6 rounded-2xl shadow-lg">
+                    <h4 class="font-game text-xl text-orange-400 mb-4">Abilities & Skills</h4>
+                    <ul id="player-skills" class="text-left space-y-2"></ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl shadow-lg">
+                    <h4 class="font-game text-xl text-purple-40…
